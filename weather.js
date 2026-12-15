@@ -4,8 +4,8 @@
  */
 
 // Our classroom coordinates
-var latitude = 51.521876;
-var longitude = -0.134675;
+var latitude = 114;
+var longitude = 22.5;
 
 // Define the Open-Meteo URL endpoint for a daily forecast
 var url =
@@ -52,7 +52,7 @@ async function getWeatherData() {
     const unit = data.daily_units.temperature_2m_max; // °C or °F
 
     var htmlContent =
-      "<h2>7-Day Forecast for the weather outside the classroom</h2>";
+      "<h2>7-Day Forecast for the weather in Shenzhen</h2>";
 
     // Loop through the 7 days of forecast data
     for (var i = 0; i < dates.length; i++) {
