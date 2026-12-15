@@ -4,8 +4,8 @@
  */
 
 // Our classroom coordinates
-var latitude = 114;
-var longitude = 22.5;
+var latitude = 22.54;
+var longitude = 114.06;
 
 // Define the Open-Meteo URL endpoint for a daily forecast
 var url =
